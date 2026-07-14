@@ -1,0 +1,73 @@
+# ====================
+# Gradle 构建系统（必须！）
+# ====================
+.gradle/
+build/
+out/
+bin/
+gradle.properties
+gradle-wrapper.properties
+gradle-wrapper.jar
+/gradlew
+/gradlew.bat
+
+# ====================
+# IntelliJ IDEA（必须！）
+# ====================
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+/.idea/
+/out/
+
+# ====================
+# VS Code（你没用，但留着无害）
+# ====================
+.vscode/
+
+# ====================
+# Eclipse（你没用，但留着无害）
+# ====================
+.classpath
+.project
+.settings/
+*.launch
+
+# ====================
+# Minecraft 游戏运行文件（极其重要！）
+# ====================
+run/
+logs/
+crash-reports/
+saves/
+resourcepacks/
+server.properties
+options.txt
+optionsshaders.txt
+hotswap-agent.properties
+
+# ====================
+# 操作系统垃圾文件
+# ====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ====================
+# 日志和临时文件
+# ====================
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# ====================
+# 模组构建产物（如果你用 build 命令的话）
+# ====================
+build/libs/
+build/resources/
+build/tmp/
+/build/
